@@ -62,7 +62,7 @@
         <span class="target">survey of <b>bricknbolt.com</b></span>
       </div>
       <div class="mast-meta">
-        <span class="livedot" aria-hidden="true"></span>Re-measured 24 Sep 2026 · 6 templates<br>
+        <span class="livedot" aria-hidden="true"></span>Re-measured 30 Nov 2026 · 6 templates<br>
         12,458 URLs enumerated · 157 checks<br>
         <span class="whoami"><span id="lock-who"></span><button type="button" id="signout">Sign out</button></span>
       </div>
@@ -82,9 +82,9 @@
         invisible in the other — and the work that fixes each is not the same work.
       </p>
       <div class="scorecard" role="table" aria-label="Audit scores out of ten">
-        <div class="sc" role="row"><span class="sc-k" role="cell">SEO</span><span class="sc-v is-mid" role="cell">4<i>/10</i></span><span class="sc-n" role="cell">Sound base, broken architecture</span></div>
-        <div class="sc" role="row"><span class="sc-k" role="cell">GEO</span><span class="sc-v is-low" role="cell">3<i>/10</i></span><span class="sc-n" role="cell">Entity conflicts, and a stale fact</span></div>
-        <div class="sc" role="row"><span class="sc-k" role="cell">AEO</span><span class="sc-v is-mid" role="cell">5<i>/10</i></span><span class="sc-n" role="cell">Markup good, passages not shaped</span></div>
+        <div class="sc" role="row"><span class="sc-k" role="cell">SEO</span><span class="sc-v is-mid" role="cell">5<i>/10</i></span><span class="sc-n" role="cell">Up 4 — worst defect cleared</span></div>
+        <div class="sc" role="row"><span class="sc-k" role="cell">GEO</span><span class="sc-v is-mid" role="cell">5<i>/10</i></span><span class="sc-n" role="cell">Up 3 — stale fact corrected</span></div>
+        <div class="sc" role="row"><span class="sc-k" role="cell">AEO</span><span class="sc-v is-mid" role="cell">5<i>/10</i></span><span class="sc-n" role="cell">Unchanged — no AEO work landed</span></div>
       </div>
     </div>
   </div>
@@ -165,6 +165,72 @@
       <span class="gate-go">Open the AEO/GEO snags<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </div>
   </a>
+</section>
+
+<!-- ══ PROGRESS SINCE THE FIRST SURVEY ═══════════════════════════════════ -->
+<section class="wrap progress" aria-labelledby="progress-h">
+  <div class="prog-head">
+    <span class="eyebrow">22 Sep &rarr; 30 Nov 2026</span>
+    <h2 id="progress-h">Ten weeks on</h2>
+    <p>Four of the eight critical findings have moved. Search traffic fell over the
+       same period &mdash; but rankings did not, which points somewhere other than the site.</p>
+  </div>
+
+  <div class="prog-grid">
+    <div class="prog-col prog-col--good">
+      <h3>Fixed</h3>
+      <ul>
+        <li><b>The one-pixel search-only blocks are gone.</b> 19 blocks, 1,450 words per
+            page, sized so only a crawler could read them. Zero today. This was the worst
+            defect in the survey.</li>
+        <li><b>Bengaluru pages name the right authority.</b> &ldquo;Greater Bengaluru&rdquo;
+            &times;2, BBMP down from &times;9 to &times;1.</li>
+        <li><b>The commercial title names the city again.</b> Was
+            &ldquo;Commercial Construction in&nbsp;&nbsp;- Brick&amp;Bolt&rdquo;.</li>
+      </ul>
+    </div>
+    <div class="prog-col prog-col--part">
+      <h3>Half done</h3>
+      <ul>
+        <li><b>Self-declared rating.</b> Off the city and commercial templates; still on
+            the homepage at 4.7 from 10,000, with no Review nodes behind it.</li>
+        <li><b>Commercial template.</b> Title fixed, <code>&lt;h1&gt;</code> still empty &mdash;
+            now confirmed in the rendered DOM, so the earlier caveat on this one is closed.</li>
+      </ul>
+    </div>
+    <div class="prog-col prog-col--bad">
+      <h3>Untouched, or worse</h3>
+      <ul>
+        <li><b>Security headers: still 0 of 9</b> after ten weeks, still announcing
+            nginx/1.18.0 and Next.js.</li>
+        <li><b>Competing city pages went up, not down</b> &mdash; 192&nbsp;&rarr;&nbsp;198 pages,
+            122&nbsp;&rarr;&nbsp;128 needing consolidation.</li>
+        <li><b>No AEO work landed.</b> Answer passages, question headings and Review
+            schema are where they were.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="prog-traffic">
+    <h3>What the traffic did</h3>
+    <div class="tgrid">
+      <div class="tcell"><span class="tk">Impressions</span><span class="tv">2.68M <i>&rarr;</i> 2.05M</span><span class="td is-down">&minus;24%</span></div>
+      <div class="tcell"><span class="tk">Clicks</span><span class="tv">11,409 <i>&rarr;</i> 7,175</span><span class="td is-down">&minus;37%</span></div>
+      <div class="tcell"><span class="tk">Click-through</span><span class="tv">0.43% <i>&rarr;</i> 0.35%</span><span class="td is-down">&minus;18%</span></div>
+      <div class="tcell"><span class="tk">Position, same pages</span><span class="tv">median <i>&Delta;</i> +0.05</span><span class="td is-flat">flat</span></div>
+    </div>
+    <p class="tnote">
+      Positions held. Across the top 18 pages by September impressions the median change
+      is +0.05 and several improved &mdash; the Bengaluru city page is unchanged at 8.4, the
+      homepage went 8.0&nbsp;&rarr;&nbsp;7.2. So this is not lost rankings. Fewer people clicked
+      the same results, which on a site built of definitional queries
+      (&ldquo;pmc full form&rdquo;, &ldquo;what is dpc&rdquo;) usually means the answer is now
+      shown on the results page. <b>That stays a hypothesis until someone checks the live
+      results page</b> &mdash; and Diwali falls inside this window, so expect some seasonal
+      softening too. The sitewide average position looks far worse (8.88&nbsp;&rarr;&nbsp;13.14)
+      but that is query mix, not decline: more pages are surfacing, on longer-tail terms.
+    </p>
+  </div>
 </section>
 
 <div class="survey wrap">
